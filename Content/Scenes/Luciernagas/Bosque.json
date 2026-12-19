@@ -1,0 +1,1812 @@
+{
+  "schemaVersion": 1,
+  "name": "Bosque",
+  "nextId": 63,
+  "grid": [16, 16],
+  "layers": [
+    {
+      "id": "fondo",
+      "order": 0,
+      "visible": true,
+      "locked": false
+    },
+    {
+      "id": "mundo",
+      "order": 20,
+      "visible": true,
+      "locked": false
+    },
+    {
+      "id": "suelo",
+      "order": 10,
+      "visible": true,
+      "locked": false
+    },
+    {
+      "id": "frente",
+      "order": 30,
+      "visible": true,
+      "locked": false
+    }
+  ],
+  "objects": [
+    {
+      "id": 1,
+      "name": "Camara",
+      "parent": null,
+      "layer": "mundo",
+      "order": 0,
+      "transform": {
+        "position": [400, 400],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "camera",
+          "size": [800, 800],
+          "primary": true
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Jardin",
+      "parent": null,
+      "layer": "fondo",
+      "order": 0,
+      "transform": {
+        "position": [0, 0],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "sprite",
+          "texture": "Luciernagas/Jardin.png",
+          "origin": [0, 0],
+          "color": [255, 255, 255, 255],
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Inicio",
+      "parent": null,
+      "layer": "mundo",
+      "order": 0,
+      "transform": {
+        "position": [90, 720],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "marker",
+          "kind": "inicio"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Flor",
+      "parent": null,
+      "layer": "suelo",
+      "order": 0,
+      "transform": {
+        "position": [60, 640],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "sprite",
+          "texture": "Luciernagas/Flores.png",
+          "rect": [0, 0, 16, 16],
+          "origin": [8, 14],
+          "color": [255, 255, 255, 255],
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Flor",
+      "parent": null,
+      "layer": "suelo",
+      "order": 0,
+      "transform": {
+        "position": [350, 760],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "sprite",
+          "texture": "Luciernagas/Flores.png",
+          "rect": [16, 0, 16, 16],
+          "origin": [8, 14],
+          "color": [255, 255, 255, 255],
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Flor",
+      "parent": null,
+      "layer": "suelo",
+      "order": 0,
+      "transform": {
+        "position": [520, 470],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "sprite",
+          "texture": "Luciernagas/Flores.png",
+          "rect": [0, 0, 16, 16],
+          "origin": [8, 14],
+          "color": [255, 255, 255, 255],
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Flor",
+      "parent": null,
+      "layer": "suelo",
+      "order": 0,
+      "transform": {
+        "position": [90, 260],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "sprite",
+          "texture": "Luciernagas/Flores.png",
+          "rect": [16, 0, 16, 16],
+          "origin": [8, 14],
+          "color": [255, 255, 255, 255],
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Arbusto",
+      "parent": null,
+      "layer": "mundo",
+      "order": 0,
+      "transform": {
+        "position": [40, 560],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "sprite",
+          "texture": "Luciernagas/Arbusto.png",
+          "origin": [24, 40],
+          "color": [255, 255, 255, 255],
+          "visible": true
+        },
+        {
+          "type": "collider",
+          "box": [-17, -34, 34, 36],
+          "trigger": false
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Arbusto",
+      "parent": null,
+      "layer": "mundo",
+      "order": 0,
+      "transform": {
+        "position": [76, 560],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "sprite",
+          "texture": "Luciernagas/Arbusto.png",
+          "origin": [24, 40],
+          "color": [255, 255, 255, 255],
+          "visible": true
+        },
+        {
+          "type": "collider",
+          "box": [-17, -34, 34, 36],
+          "trigger": false
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Arbusto",
+      "parent": null,
+      "layer": "mundo",
+      "order": 0,
+      "transform": {
+        "position": [112, 560],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "sprite",
+          "texture": "Luciernagas/Arbusto.png",
+          "origin": [24, 40],
+          "color": [255, 255, 255, 255],
+          "visible": true
+        },
+        {
+          "type": "collider",
+          "box": [-17, -34, 34, 36],
+          "trigger": false
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Arbusto",
+      "parent": null,
+      "layer": "mundo",
+      "order": 0,
+      "transform": {
+        "position": [148, 560],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "sprite",
+          "texture": "Luciernagas/Arbusto.png",
+          "origin": [24, 40],
+          "color": [255, 255, 255, 255],
+          "visible": true
+        },
+        {
+          "type": "collider",
+          "box": [-17, -34, 34, 36],
+          "trigger": false
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Arbusto",
+      "parent": null,
+      "layer": "mundo",
+      "order": 0,
+      "transform": {
+        "position": [184, 560],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "sprite",
+          "texture": "Luciernagas/Arbusto.png",
+          "origin": [24, 40],
+          "color": [255, 255, 255, 255],
+          "visible": true
+        },
+        {
+          "type": "collider",
+          "box": [-17, -34, 34, 36],
+          "trigger": false
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Arbusto",
+      "parent": null,
+      "layer": "mundo",
+      "order": 0,
+      "transform": {
+        "position": [220, 560],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "sprite",
+          "texture": "Luciernagas/Arbusto.png",
+          "origin": [24, 40],
+          "color": [255, 255, 255, 255],
+          "visible": true
+        },
+        {
+          "type": "collider",
+          "box": [-17, -34, 34, 36],
+          "trigger": false
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Arbusto",
+      "parent": null,
+      "layer": "mundo",
+      "order": 0,
+      "transform": {
+        "position": [256, 560],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "sprite",
+          "texture": "Luciernagas/Arbusto.png",
+          "origin": [24, 40],
+          "color": [255, 255, 255, 255],
+          "visible": true
+        },
+        {
+          "type": "collider",
+          "box": [-17, -34, 34, 36],
+          "trigger": false
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Arbusto",
+      "parent": null,
+      "layer": "mundo",
+      "order": 0,
+      "transform": {
+        "position": [292, 560],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "sprite",
+          "texture": "Luciernagas/Arbusto.png",
+          "origin": [24, 40],
+          "color": [255, 255, 255, 255],
+          "visible": true
+        },
+        {
+          "type": "collider",
+          "box": [-17, -34, 34, 36],
+          "trigger": false
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Arbusto",
+      "parent": null,
+      "layer": "mundo",
+      "order": 0,
+      "transform": {
+        "position": [328, 560],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "sprite",
+          "texture": "Luciernagas/Arbusto.png",
+          "origin": [24, 40],
+          "color": [255, 255, 255, 255],
+          "visible": true
+        },
+        {
+          "type": "collider",
+          "box": [-17, -34, 34, 36],
+          "trigger": false
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "name": "Arbusto",
+      "parent": null,
+      "layer": "mundo",
+      "order": 0,
+      "transform": {
+        "position": [364, 560],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "sprite",
+          "texture": "Luciernagas/Arbusto.png",
+          "origin": [24, 40],
+          "color": [255, 255, 255, 255],
+          "visible": true
+        },
+        {
+          "type": "collider",
+          "box": [-17, -34, 34, 36],
+          "trigger": false
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "name": "Arbusto",
+      "parent": null,
+      "layer": "mundo",
+      "order": 0,
+      "transform": {
+        "position": [400, 560],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "sprite",
+          "texture": "Luciernagas/Arbusto.png",
+          "origin": [24, 40],
+          "color": [255, 255, 255, 255],
+          "visible": true
+        },
+        {
+          "type": "collider",
+          "box": [-17, -34, 34, 36],
+          "trigger": false
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "name": "Arbusto",
+      "parent": null,
+      "layer": "mundo",
+      "order": 0,
+      "transform": {
+        "position": [436, 560],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "sprite",
+          "texture": "Luciernagas/Arbusto.png",
+          "origin": [24, 40],
+          "color": [255, 255, 255, 255],
+          "visible": true
+        },
+        {
+          "type": "collider",
+          "box": [-17, -34, 34, 36],
+          "trigger": false
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "name": "Arbusto",
+      "parent": null,
+      "layer": "mundo",
+      "order": 0,
+      "transform": {
+        "position": [472, 560],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "sprite",
+          "texture": "Luciernagas/Arbusto.png",
+          "origin": [24, 40],
+          "color": [255, 255, 255, 255],
+          "visible": true
+        },
+        {
+          "type": "collider",
+          "box": [-17, -34, 34, 36],
+          "trigger": false
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "name": "Arbusto",
+      "parent": null,
+      "layer": "mundo",
+      "order": 0,
+      "transform": {
+        "position": [508, 560],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "sprite",
+          "texture": "Luciernagas/Arbusto.png",
+          "origin": [24, 40],
+          "color": [255, 255, 255, 255],
+          "visible": true
+        },
+        {
+          "type": "collider",
+          "box": [-17, -34, 34, 36],
+          "trigger": false
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "name": "Arbusto",
+      "parent": null,
+      "layer": "mundo",
+      "order": 0,
+      "transform": {
+        "position": [544, 560],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "sprite",
+          "texture": "Luciernagas/Arbusto.png",
+          "origin": [24, 40],
+          "color": [255, 255, 255, 255],
+          "visible": true
+        },
+        {
+          "type": "collider",
+          "box": [-17, -34, 34, 36],
+          "trigger": false
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "name": "Arbusto",
+      "parent": null,
+      "layer": "mundo",
+      "order": 0,
+      "transform": {
+        "position": [256, 330],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "sprite",
+          "texture": "Luciernagas/Arbusto.png",
+          "origin": [24, 40],
+          "color": [255, 255, 255, 255],
+          "visible": true
+        },
+        {
+          "type": "collider",
+          "box": [-17, -34, 34, 36],
+          "trigger": false
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "name": "Arbusto",
+      "parent": null,
+      "layer": "mundo",
+      "order": 0,
+      "transform": {
+        "position": [292, 330],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "sprite",
+          "texture": "Luciernagas/Arbusto.png",
+          "origin": [24, 40],
+          "color": [255, 255, 255, 255],
+          "visible": true
+        },
+        {
+          "type": "collider",
+          "box": [-17, -34, 34, 36],
+          "trigger": false
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "name": "Arbusto",
+      "parent": null,
+      "layer": "mundo",
+      "order": 0,
+      "transform": {
+        "position": [328, 330],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "sprite",
+          "texture": "Luciernagas/Arbusto.png",
+          "origin": [24, 40],
+          "color": [255, 255, 255, 255],
+          "visible": true
+        },
+        {
+          "type": "collider",
+          "box": [-17, -34, 34, 36],
+          "trigger": false
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "name": "Arbusto",
+      "parent": null,
+      "layer": "mundo",
+      "order": 0,
+      "transform": {
+        "position": [364, 330],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "sprite",
+          "texture": "Luciernagas/Arbusto.png",
+          "origin": [24, 40],
+          "color": [255, 255, 255, 255],
+          "visible": true
+        },
+        {
+          "type": "collider",
+          "box": [-17, -34, 34, 36],
+          "trigger": false
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "name": "Arbusto",
+      "parent": null,
+      "layer": "mundo",
+      "order": 0,
+      "transform": {
+        "position": [400, 330],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "sprite",
+          "texture": "Luciernagas/Arbusto.png",
+          "origin": [24, 40],
+          "color": [255, 255, 255, 255],
+          "visible": true
+        },
+        {
+          "type": "collider",
+          "box": [-17, -34, 34, 36],
+          "trigger": false
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "name": "Arbusto",
+      "parent": null,
+      "layer": "mundo",
+      "order": 0,
+      "transform": {
+        "position": [436, 330],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "sprite",
+          "texture": "Luciernagas/Arbusto.png",
+          "origin": [24, 40],
+          "color": [255, 255, 255, 255],
+          "visible": true
+        },
+        {
+          "type": "collider",
+          "box": [-17, -34, 34, 36],
+          "trigger": false
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "name": "Arbusto",
+      "parent": null,
+      "layer": "mundo",
+      "order": 0,
+      "transform": {
+        "position": [472, 330],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "sprite",
+          "texture": "Luciernagas/Arbusto.png",
+          "origin": [24, 40],
+          "color": [255, 255, 255, 255],
+          "visible": true
+        },
+        {
+          "type": "collider",
+          "box": [-17, -34, 34, 36],
+          "trigger": false
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "name": "Arbusto",
+      "parent": null,
+      "layer": "mundo",
+      "order": 0,
+      "transform": {
+        "position": [508, 330],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "sprite",
+          "texture": "Luciernagas/Arbusto.png",
+          "origin": [24, 40],
+          "color": [255, 255, 255, 255],
+          "visible": true
+        },
+        {
+          "type": "collider",
+          "box": [-17, -34, 34, 36],
+          "trigger": false
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "name": "Arbusto",
+      "parent": null,
+      "layer": "mundo",
+      "order": 0,
+      "transform": {
+        "position": [544, 330],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "sprite",
+          "texture": "Luciernagas/Arbusto.png",
+          "origin": [24, 40],
+          "color": [255, 255, 255, 255],
+          "visible": true
+        },
+        {
+          "type": "collider",
+          "box": [-17, -34, 34, 36],
+          "trigger": false
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "name": "Arbusto",
+      "parent": null,
+      "layer": "mundo",
+      "order": 0,
+      "transform": {
+        "position": [580, 330],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "sprite",
+          "texture": "Luciernagas/Arbusto.png",
+          "origin": [24, 40],
+          "color": [255, 255, 255, 255],
+          "visible": true
+        },
+        {
+          "type": "collider",
+          "box": [-17, -34, 34, 36],
+          "trigger": false
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "name": "Arbusto",
+      "parent": null,
+      "layer": "mundo",
+      "order": 0,
+      "transform": {
+        "position": [616, 330],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "sprite",
+          "texture": "Luciernagas/Arbusto.png",
+          "origin": [24, 40],
+          "color": [255, 255, 255, 255],
+          "visible": true
+        },
+        {
+          "type": "collider",
+          "box": [-17, -34, 34, 36],
+          "trigger": false
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "name": "Arbusto",
+      "parent": null,
+      "layer": "mundo",
+      "order": 0,
+      "transform": {
+        "position": [652, 330],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "sprite",
+          "texture": "Luciernagas/Arbusto.png",
+          "origin": [24, 40],
+          "color": [255, 255, 255, 255],
+          "visible": true
+        },
+        {
+          "type": "collider",
+          "box": [-17, -34, 34, 36],
+          "trigger": false
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "name": "Arbusto",
+      "parent": null,
+      "layer": "mundo",
+      "order": 0,
+      "transform": {
+        "position": [688, 330],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "sprite",
+          "texture": "Luciernagas/Arbusto.png",
+          "origin": [24, 40],
+          "color": [255, 255, 255, 255],
+          "visible": true
+        },
+        {
+          "type": "collider",
+          "box": [-17, -34, 34, 36],
+          "trigger": false
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "name": "Arbusto",
+      "parent": null,
+      "layer": "mundo",
+      "order": 0,
+      "transform": {
+        "position": [724, 330],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "sprite",
+          "texture": "Luciernagas/Arbusto.png",
+          "origin": [24, 40],
+          "color": [255, 255, 255, 255],
+          "visible": true
+        },
+        {
+          "type": "collider",
+          "box": [-17, -34, 34, 36],
+          "trigger": false
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "name": "Arbusto",
+      "parent": null,
+      "layer": "mundo",
+      "order": 0,
+      "transform": {
+        "position": [760, 330],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "sprite",
+          "texture": "Luciernagas/Arbusto.png",
+          "origin": [24, 40],
+          "color": [255, 255, 255, 255],
+          "visible": true
+        },
+        {
+          "type": "collider",
+          "box": [-17, -34, 34, 36],
+          "trigger": false
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "name": "Espinas",
+      "parent": null,
+      "layer": "mundo",
+      "order": 0,
+      "transform": {
+        "position": [650, 640],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "sprite",
+          "texture": "Luciernagas/Espinas.png",
+          "origin": [16, 26],
+          "color": [255, 255, 255, 255],
+          "visible": true
+        },
+        {
+          "type": "collider",
+          "box": [-12, -22, 24, 24],
+          "trigger": true
+        },
+        {
+          "type": "marker",
+          "kind": "espinas"
+        },
+        {
+          "type": "behavior",
+          "id": "Espinas",
+          "params": {}
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "name": "Espinas",
+      "parent": null,
+      "layer": "mundo",
+      "order": 0,
+      "transform": {
+        "position": [420, 450],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "sprite",
+          "texture": "Luciernagas/Espinas.png",
+          "origin": [16, 26],
+          "color": [255, 255, 255, 255],
+          "visible": true
+        },
+        {
+          "type": "collider",
+          "box": [-12, -22, 24, 24],
+          "trigger": true
+        },
+        {
+          "type": "marker",
+          "kind": "espinas"
+        },
+        {
+          "type": "behavior",
+          "id": "Espinas",
+          "params": {}
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "name": "Espinas",
+      "parent": null,
+      "layer": "mundo",
+      "order": 0,
+      "transform": {
+        "position": [150, 420],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "sprite",
+          "texture": "Luciernagas/Espinas.png",
+          "origin": [16, 26],
+          "color": [255, 255, 255, 255],
+          "visible": true
+        },
+        {
+          "type": "collider",
+          "box": [-12, -22, 24, 24],
+          "trigger": true
+        },
+        {
+          "type": "marker",
+          "kind": "espinas"
+        },
+        {
+          "type": "behavior",
+          "id": "Espinas",
+          "params": {}
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "name": "Espinas",
+      "parent": null,
+      "layer": "mundo",
+      "order": 0,
+      "transform": {
+        "position": [480, 200],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "sprite",
+          "texture": "Luciernagas/Espinas.png",
+          "origin": [16, 26],
+          "color": [255, 255, 255, 255],
+          "visible": true
+        },
+        {
+          "type": "collider",
+          "box": [-12, -22, 24, 24],
+          "trigger": true
+        },
+        {
+          "type": "marker",
+          "kind": "espinas"
+        },
+        {
+          "type": "behavior",
+          "id": "Espinas",
+          "params": {}
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "name": "Arbol",
+      "parent": null,
+      "layer": "mundo",
+      "order": 0,
+      "transform": {
+        "position": [460, 720],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "sprite",
+          "texture": "Luciernagas/Tronco.png",
+          "origin": [16, 28],
+          "color": [255, 255, 255, 255],
+          "visible": true
+        },
+        {
+          "type": "collider",
+          "box": [-7, -6, 14, 8],
+          "trigger": false
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "name": "Copa",
+      "parent": 42,
+      "layer": "frente",
+      "order": 0,
+      "transform": {
+        "position": [0, -14],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "sprite",
+          "texture": "Luciernagas/Copa.png",
+          "origin": [48, 84],
+          "color": [255, 255, 255, 255],
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "name": "Arbol",
+      "parent": null,
+      "layer": "mundo",
+      "order": 0,
+      "transform": {
+        "position": [740, 700],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "sprite",
+          "texture": "Luciernagas/Tronco.png",
+          "origin": [16, 28],
+          "color": [255, 255, 255, 255],
+          "visible": true
+        },
+        {
+          "type": "collider",
+          "box": [-7, -6, 14, 8],
+          "trigger": false
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "name": "Copa",
+      "parent": 44,
+      "layer": "frente",
+      "order": 0,
+      "transform": {
+        "position": [0, -14],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "sprite",
+          "texture": "Luciernagas/Copa.png",
+          "origin": [48, 84],
+          "color": [255, 255, 255, 255],
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "name": "Arbol",
+      "parent": null,
+      "layer": "mundo",
+      "order": 0,
+      "transform": {
+        "position": [600, 420],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "sprite",
+          "texture": "Luciernagas/Tronco.png",
+          "origin": [16, 28],
+          "color": [255, 255, 255, 255],
+          "visible": true
+        },
+        {
+          "type": "collider",
+          "box": [-7, -6, 14, 8],
+          "trigger": false
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "name": "Copa",
+      "parent": 46,
+      "layer": "frente",
+      "order": 0,
+      "transform": {
+        "position": [0, -14],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "sprite",
+          "texture": "Luciernagas/Copa.png",
+          "origin": [48, 84],
+          "color": [255, 255, 255, 255],
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "name": "Arbol",
+      "parent": null,
+      "layer": "mundo",
+      "order": 0,
+      "transform": {
+        "position": [250, 460],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "sprite",
+          "texture": "Luciernagas/Tronco.png",
+          "origin": [16, 28],
+          "color": [255, 255, 255, 255],
+          "visible": true
+        },
+        {
+          "type": "collider",
+          "box": [-7, -6, 14, 8],
+          "trigger": false
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "name": "Copa",
+      "parent": 48,
+      "layer": "frente",
+      "order": 0,
+      "transform": {
+        "position": [0, -14],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "sprite",
+          "texture": "Luciernagas/Copa.png",
+          "origin": [48, 84],
+          "color": [255, 255, 255, 255],
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "name": "Arbol",
+      "parent": null,
+      "layer": "mundo",
+      "order": 0,
+      "transform": {
+        "position": [420, 250],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "sprite",
+          "texture": "Luciernagas/Tronco.png",
+          "origin": [16, 28],
+          "color": [255, 255, 255, 255],
+          "visible": true
+        },
+        {
+          "type": "collider",
+          "box": [-7, -6, 14, 8],
+          "trigger": false
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "name": "Copa",
+      "parent": 50,
+      "layer": "frente",
+      "order": 0,
+      "transform": {
+        "position": [0, -14],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "sprite",
+          "texture": "Luciernagas/Copa.png",
+          "origin": [48, 84],
+          "color": [255, 255, 255, 255],
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "name": "Arbol",
+      "parent": null,
+      "layer": "mundo",
+      "order": 0,
+      "transform": {
+        "position": [680, 260],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "sprite",
+          "texture": "Luciernagas/Tronco.png",
+          "origin": [16, 28],
+          "color": [255, 255, 255, 255],
+          "visible": true
+        },
+        {
+          "type": "collider",
+          "box": [-7, -6, 14, 8],
+          "trigger": false
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "name": "Copa",
+      "parent": 52,
+      "layer": "frente",
+      "order": 0,
+      "transform": {
+        "position": [0, -14],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "sprite",
+          "texture": "Luciernagas/Copa.png",
+          "origin": [48, 84],
+          "color": [255, 255, 255, 255],
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "name": "Luciernaga",
+      "parent": null,
+      "layer": "mundo",
+      "order": 0,
+      "transform": {
+        "position": [300, 700],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "sprite",
+          "texture": "Luciernagas/Luciernaga.png",
+          "rect": [0, 0, 32, 32],
+          "origin": [16, 16],
+          "color": [255, 255, 255, 255],
+          "visible": true
+        },
+        {
+          "type": "animation",
+          "first": 0,
+          "frames": 4,
+          "fps": 6,
+          "columns": 4,
+          "frameSize": [32, 32],
+          "mode": "loop",
+          "autoplay": true
+        },
+        {
+          "type": "collider",
+          "box": [-10, -10, 20, 20],
+          "trigger": true
+        },
+        {
+          "type": "marker",
+          "kind": "luciernaga"
+        },
+        {
+          "type": "behavior",
+          "id": "Luciernaga",
+          "params": {
+            "radio": 6,
+            "vueltas": 0.35
+          }
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "name": "Luciernaga",
+      "parent": null,
+      "layer": "mundo",
+      "order": 0,
+      "transform": {
+        "position": [520, 650],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "sprite",
+          "texture": "Luciernagas/Luciernaga.png",
+          "rect": [0, 0, 32, 32],
+          "origin": [16, 16],
+          "color": [255, 255, 255, 255],
+          "visible": true
+        },
+        {
+          "type": "animation",
+          "first": 0,
+          "frames": 4,
+          "fps": 6,
+          "columns": 4,
+          "frameSize": [32, 32],
+          "mode": "loop",
+          "autoplay": true
+        },
+        {
+          "type": "collider",
+          "box": [-10, -10, 20, 20],
+          "trigger": true
+        },
+        {
+          "type": "marker",
+          "kind": "luciernaga"
+        },
+        {
+          "type": "behavior",
+          "id": "Luciernaga",
+          "params": {
+            "radio": 6,
+            "vueltas": 0.35
+          }
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "name": "Luciernaga",
+      "parent": null,
+      "layer": "mundo",
+      "order": 0,
+      "transform": {
+        "position": [700, 470],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "sprite",
+          "texture": "Luciernagas/Luciernaga.png",
+          "rect": [0, 0, 32, 32],
+          "origin": [16, 16],
+          "color": [255, 255, 255, 255],
+          "visible": true
+        },
+        {
+          "type": "animation",
+          "first": 0,
+          "frames": 4,
+          "fps": 6,
+          "columns": 4,
+          "frameSize": [32, 32],
+          "mode": "loop",
+          "autoplay": true
+        },
+        {
+          "type": "collider",
+          "box": [-10, -10, 20, 20],
+          "trigger": true
+        },
+        {
+          "type": "marker",
+          "kind": "luciernaga"
+        },
+        {
+          "type": "behavior",
+          "id": "Luciernaga",
+          "params": {
+            "radio": 6,
+            "vueltas": 0.35
+          }
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "name": "Luciernaga",
+      "parent": null,
+      "layer": "mundo",
+      "order": 0,
+      "transform": {
+        "position": [380, 400],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "sprite",
+          "texture": "Luciernagas/Luciernaga.png",
+          "rect": [0, 0, 32, 32],
+          "origin": [16, 16],
+          "color": [255, 255, 255, 255],
+          "visible": true
+        },
+        {
+          "type": "animation",
+          "first": 0,
+          "frames": 4,
+          "fps": 6,
+          "columns": 4,
+          "frameSize": [32, 32],
+          "mode": "loop",
+          "autoplay": true
+        },
+        {
+          "type": "collider",
+          "box": [-10, -10, 20, 20],
+          "trigger": true
+        },
+        {
+          "type": "marker",
+          "kind": "luciernaga"
+        },
+        {
+          "type": "behavior",
+          "id": "Luciernaga",
+          "params": {
+            "radio": 6,
+            "vueltas": 0.35
+          }
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "name": "Luciernaga",
+      "parent": null,
+      "layer": "mundo",
+      "order": 0,
+      "transform": {
+        "position": [120, 480],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "sprite",
+          "texture": "Luciernagas/Luciernaga.png",
+          "rect": [0, 0, 32, 32],
+          "origin": [16, 16],
+          "color": [255, 255, 255, 255],
+          "visible": true
+        },
+        {
+          "type": "animation",
+          "first": 0,
+          "frames": 4,
+          "fps": 6,
+          "columns": 4,
+          "frameSize": [32, 32],
+          "mode": "loop",
+          "autoplay": true
+        },
+        {
+          "type": "collider",
+          "box": [-10, -10, 20, 20],
+          "trigger": true
+        },
+        {
+          "type": "marker",
+          "kind": "luciernaga"
+        },
+        {
+          "type": "behavior",
+          "id": "Luciernaga",
+          "params": {
+            "radio": 6,
+            "vueltas": 0.35
+          }
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "name": "Luciernaga",
+      "parent": null,
+      "layer": "mundo",
+      "order": 0,
+      "transform": {
+        "position": [300, 200],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "sprite",
+          "texture": "Luciernagas/Luciernaga.png",
+          "rect": [0, 0, 32, 32],
+          "origin": [16, 16],
+          "color": [255, 255, 255, 255],
+          "visible": true
+        },
+        {
+          "type": "animation",
+          "first": 0,
+          "frames": 4,
+          "fps": 6,
+          "columns": 4,
+          "frameSize": [32, 32],
+          "mode": "loop",
+          "autoplay": true
+        },
+        {
+          "type": "collider",
+          "box": [-10, -10, 20, 20],
+          "trigger": true
+        },
+        {
+          "type": "marker",
+          "kind": "luciernaga"
+        },
+        {
+          "type": "behavior",
+          "id": "Luciernaga",
+          "params": {
+            "radio": 6,
+            "vueltas": 0.35
+          }
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "name": "Luciernaga",
+      "parent": null,
+      "layer": "mundo",
+      "order": 0,
+      "transform": {
+        "position": [560, 120],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "sprite",
+          "texture": "Luciernagas/Luciernaga.png",
+          "rect": [0, 0, 32, 32],
+          "origin": [16, 16],
+          "color": [255, 255, 255, 255],
+          "visible": true
+        },
+        {
+          "type": "animation",
+          "first": 0,
+          "frames": 4,
+          "fps": 6,
+          "columns": 4,
+          "frameSize": [32, 32],
+          "mode": "loop",
+          "autoplay": true
+        },
+        {
+          "type": "collider",
+          "box": [-10, -10, 20, 20],
+          "trigger": true
+        },
+        {
+          "type": "marker",
+          "kind": "luciernaga"
+        },
+        {
+          "type": "behavior",
+          "id": "Luciernaga",
+          "params": {
+            "radio": 6,
+            "vueltas": 0.35
+          }
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "name": "Luciernaga",
+      "parent": null,
+      "layer": "mundo",
+      "order": 0,
+      "transform": {
+        "position": [150, 120],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "sprite",
+          "texture": "Luciernagas/Luciernaga.png",
+          "rect": [0, 0, 32, 32],
+          "origin": [16, 16],
+          "color": [255, 255, 255, 255],
+          "visible": true
+        },
+        {
+          "type": "animation",
+          "first": 0,
+          "frames": 4,
+          "fps": 6,
+          "columns": 4,
+          "frameSize": [32, 32],
+          "mode": "loop",
+          "autoplay": true
+        },
+        {
+          "type": "collider",
+          "box": [-10, -10, 20, 20],
+          "trigger": true
+        },
+        {
+          "type": "marker",
+          "kind": "luciernaga"
+        },
+        {
+          "type": "behavior",
+          "id": "Luciernaga",
+          "params": {
+            "radio": 6,
+            "vueltas": 0.35
+          }
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "name": "Farol",
+      "parent": null,
+      "layer": "mundo",
+      "order": 0,
+      "transform": {
+        "position": [710, 110],
+        "rotation": 0,
+        "scale": [1, 1]
+      },
+      "components": [
+        {
+          "type": "sprite",
+          "texture": "Luciernagas/Farol.png",
+          "rect": [0, 0, 48, 64],
+          "origin": [24, 60],
+          "color": [255, 255, 255, 255],
+          "visible": true
+        },
+        {
+          "type": "collider",
+          "box": [-18, -14, 36, 18],
+          "trigger": true
+        },
+        {
+          "type": "marker",
+          "kind": "salida"
+        },
+        {
+          "type": "behavior",
+          "id": "Farol",
+          "params": {
+            "siguiente": "Estanque"
+          }
+        }
+      ]
+    }
+  ]
+}

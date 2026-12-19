@@ -1,0 +1,2 @@
+# Git respeta los finales de línea que escribe el motor.
+*.json text eol=lf

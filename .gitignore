@@ -1,0 +1,11 @@
+# Carpetas de build con Content/, Save.json y capturas.
+/Build/
+/build/
+
+# Registro generado por "ae-project registry" sin --out
+/Generated/
+
+# Archivos del jugador si se ejecuta desde la raíz
+Content/Save.json
+Content/Screenshots/
+Content/Slots/

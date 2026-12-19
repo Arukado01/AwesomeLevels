@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "catalogVersion": 1,
+  "id": "Luciernagas",
+  "profile": "level-2d@1",
+  "enable": [],
+  "disable": [],
+  "menu": {
+    "visible": true,
+    "title": "Luciérnagas",
+    "controls": "Mover: flechas / WASD / stick izquierdo\nPausa: Esc / Start"
+  }
+}
