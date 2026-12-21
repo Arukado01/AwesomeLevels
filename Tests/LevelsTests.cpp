@@ -4,6 +4,7 @@
 
 #include <algorithm>
 #include <cstdio>
+#include <cstdlib>
 #include <deque>
 #include <filesystem>
 #include <fstream>
@@ -162,6 +163,9 @@ namespace {
 } // namespace
 
 int main() {
+  if (std::getenv("AE_TEST_FORCE_FAIL")) {
+    EXPECT_TRUE(false); // la prueba negativa comprueba que un fallo se ve
+  }
   // Prefabs válidos, con una sola raíz y sin cámara primaria.
   std::map<std::string, Doc> prefabs;
   for (const fs::path &file : Documents(SCENES / "Prefabs")) {
